@@ -1,0 +1,11 @@
+Fecha,Entidad,Asunto / expediente,Archivo,Tipo,Contenido (según el correo),Utilidad para el corpus
+2026-02-24,EsSalud,Solicitud de acceso a la información,CARTA-000012-2026-GCOP.pdf,PDF,Carta de respuesta,Texto administrativo
+2026-02-24,EsSalud,Solicitud de acceso a la información,NOTA-000052-2026-OIO-GCOP.pdf,PDF,Nota interna,Texto administrativo
+2026-02-24,EsSalud,Solicitud de acceso a la información,R47.pdf,PDF,Documento anexo (revisar),Por revisar
+2026-02-24,EsSalud,Solicitud de acceso a la información,Consultas y Diferimiento en EsSalud.xlsx,Excel,Datos tabulares de consultas y diferimientos,"Datos estructurados, no texto libre"
+2025-07-05,Contraloría,Exp. 0820250453346,RESPUESTA - MEMO 3885.XLSX,Excel,Lista de informes de control sobre obras paralizadas,Datos estructurados
+2025-06-30,Contraloría,Exp. 0820250453347,RESPUESTA.XLSX,Excel,Lista de informes de auditoría con sobrecostos,Datos estructurados
+2025-06-26,MTC,HR T-247597-2025,CARGO OFICIO 3517-2025-MTC-SIN ACUSE.pdf,PDF,"Cargo de notificación, sin acuse",No es respuesta de fondo
+2024-12-17,Ministerio Público (Moquegua),Carta 44-2024,CARTA000044-2024-MP-FN-PJFSMOQUEGUA.pdf,PDF,Carta de respuesta,Texto administrativo
+2024-12-17,Ministerio Público (Moquegua),Carta 44-2024,OFICIO000243-2024-MP-FN-AGI-MOQUEGUA.pdf,PDF,Oficio,Texto administrativo
+2024-12-17,Ministerio Público (Moquegua),Carta 44-2024,LISTADO DE CASOS.pdf,PDF,Listado de casos (contiene datos de personas: anonimizar),Con datos personales
