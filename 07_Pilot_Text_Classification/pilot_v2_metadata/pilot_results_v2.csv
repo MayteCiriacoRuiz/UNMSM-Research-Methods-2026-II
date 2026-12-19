@@ -1,0 +1,19 @@
+task,model,positive_rate,bal_acc,bal_acc_sd,auc,auc_sd,predicted_positive_rate
+A. Request attended (n=89),Majority class,0.73,0.5,0.0,0.5,0.0,1.0
+A. Request attended (n=89),Logistic regression,0.73,0.5,0.0,0.468,0.003,1.0
+A. Request attended (n=89),SVM (RBF),0.73,0.5,0.0,0.458,0.016,1.0
+A. Request attended (n=89),Decision tree,0.73,0.5,0.0,0.522,0.0,1.0
+A. Request attended (n=89),Random forest,0.73,0.487,0.007,0.474,0.01,0.36
+A. Request attended (n=89),Gradient boosting,0.73,0.5,0.0,0.458,0.0,1.0
+B. Redirected to another office (n=89),Majority class,0.2,0.5,0.0,0.5,0.0,0.0
+B. Redirected to another office (n=89),Logistic regression,0.2,0.5,0.0,0.6,0.037,0.0
+B. Redirected to another office (n=89),SVM (RBF),0.2,0.5,0.0,0.584,0.04,0.0
+B. Redirected to another office (n=89),Decision tree,0.2,0.5,0.0,0.474,0.009,0.0
+B. Redirected to another office (n=89),Random forest,0.2,0.493,0.027,0.591,0.019,0.14
+B. Redirected to another office (n=89),Gradient boosting,0.2,0.5,0.0,0.518,0.016,0.0
+C. Slow closing > median 11 days (n=62),Majority class,0.48,0.412,0.0,0.412,0.0,0.29
+C. Slow closing > median 11 days (n=62),Logistic regression,0.48,0.601,0.036,0.571,0.022,0.84
+C. Slow closing > median 11 days (n=62),SVM (RBF),0.48,0.596,0.031,0.539,0.023,0.79
+C. Slow closing > median 11 days (n=62),Decision tree,0.48,0.5,0.0,0.551,0.002,1.0
+C. Slow closing > median 11 days (n=62),Random forest,0.48,0.59,0.028,0.551,0.025,0.77
+C. Slow closing > median 11 days (n=62),Gradient boosting,0.48,0.41,0.017,0.388,0.057,0.8
