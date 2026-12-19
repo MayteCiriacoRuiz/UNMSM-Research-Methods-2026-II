@@ -1,0 +1,68 @@
+doc_id,entity,file_type,pages_or_sheets,label_doc_type,label_by_annotator1
+D01,MINSA,pdf,1,nota_memo,nota_memo
+D02,MINSA,pdf,20,informe,informe
+D03,EsSalud,pdf,1,carta,carta
+D04,OEFA,pdf,3,carta,carta
+D05,SERVIR,pdf,2,carta,carta
+D06,SERVIR,pdf,3,nota_memo,nota_memo
+D07,SERVIR,xlsx,1,hoja_calculo,hoja_calculo
+D08,Contraloria,xlsx,3,hoja_calculo,hoja_calculo
+D09,Contraloria,xlsx,2,hoja_calculo,hoja_calculo
+D10,MINSA,pdf,1,nota_memo,nota_memo
+D11,MINSA,pdf,1,nota_memo,nota_memo
+D12,EsSalud,pdf,2,carta,carta
+D13,EsSalud,pdf,1,nota_memo,nota_memo
+D14,EsSalud,xlsx,6,hoja_calculo,hoja_calculo
+D15,EsSalud,pdf,1,otro,otro
+D16,DIRESA Lima,pdf,4,carta,carta
+D17,MINSA (DIRESA Ica),pdf,9,nota_memo,nota_memo
+D18,MTC,pdf,2,otro,otro
+D19,DIRESA Junin,pdf,3,carta,carta
+D20,MINSA,pdf,1,carta,carta
+D21,MINSA,pdf,1,nota_memo,nota_memo
+D22,MINSA,pdf,1,nota_memo,nota_memo
+D23,MINSA,pdf,2,carta,carta
+D24,MINSA,pdf,1,nota_memo,nota_memo
+D25,MINSA,pdf,1,nota_memo,nota_memo
+D26,MINSA,pdf,1,nota_memo,nota_memo
+D27,MINSA,pdf,2,nota_memo,nota_memo
+D28,ANA,pdf,2,carta,carta
+D29,Hospital Moquegua,pdf,2,informe,informe
+D30,Hospital Moquegua,pdf,2,informe,informe
+D31,Hospital Ventanilla,pdf,1,informe,informe
+D32,Hospital Ventanilla,pdf,2,informe,informe
+D33,Hospital Ventanilla,pdf,18,nota_memo,nota_memo
+D34,DIRESA Cajamarca,pdf,1,nota_memo,nota_memo
+D35,DIRESA Pasco,pdf,1,informe,informe
+D36,DIRESA Pasco,pdf,1,informe,informe
+D37,DIRESA Pasco,pdf,1,informe,informe
+D38,DIRESA Pasco,pdf,1,informe,informe
+D39,DIRESA Pasco,pdf,1,otro,otro
+D40,DIRESA Tacna,pdf,1,otro,otro
+D41,DIRESA Tacna,pdf,5,nota_memo,nota_memo
+D42,MINEDU,pdf,2,carta,carta
+D43,MINEDU,pdf,2,nota_memo,nota_memo
+D44,CENARES,pdf,26,nota_memo,nota_memo
+D45,DIRESA Huancavelica,pdf,7,carta,carta
+D46,Hospital Lambayeque,pdf,1,nota_memo,nota_memo
+D47,DIRESA Huancavelica,pdf,3,nota_memo,nota_memo
+D48,PCM,pdf,2,otro,otro
+D49,PCM,pdf,2,nota_memo,nota_memo
+D50,PCM,pdf,2,carta,carta
+D51,PCM,pdf,1,otro,otro
+D52,Presidencia,pdf,2,carta,carta
+D53,Presidencia,pdf,1,nota_memo,nota_memo
+D54,EsSalud,pdf,5,carta,carta
+D55,MINEDU,pdf,1,nota_memo,nota_memo
+D56,MINEDU,pdf,1,otro,otro
+D57,Hospital (estadistica),docx,0,informe,informe
+D58,Hospital (estadistica),xlsx,2,hoja_calculo,hoja_calculo
+D59,MINSA,pdf,1,nota_memo,nota_memo
+D60,MINSA,pdf,1,nota_memo,nota_memo
+D61,MINSA,xlsx,7,hoja_calculo,hoja_calculo
+D62,MINSA,pdf,1,nota_memo,nota_memo
+D63,MINSA,pdf,1,nota_memo,nota_memo
+D64,Ministerio Publico,pdf,1,carta,carta
+D65,Ministerio Publico,pdf,1,nota_memo,nota_memo
+D66,Ministerio Publico,pdf,1,carta,carta
+D67,Ministerio Publico,pdf,1,nota_memo,nota_memo

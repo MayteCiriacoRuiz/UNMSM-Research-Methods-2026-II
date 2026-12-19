@@ -1,0 +1,8 @@
+model,macro_F1_mean,macro_F1_sd,balanced_acc_mean,balanced_acc_sd,accuracy_mean,gap_acc_train_minus_val,gap_acc_sd,gap_macroF1_train_minus_val,gap_macroF1_sd
+Majority class,0.115,0.003,0.176,0.029,0.346,0.064,0.086,0.0,0.003
+Naive Bayes,0.276,0.016,0.294,0.013,0.469,0.261,0.018,0.352,0.033
+Logistic regression,0.579,0.035,0.534,0.028,0.588,0.36,0.02,0.379,0.034
+Linear SVM,0.584,0.03,0.536,0.029,0.597,0.388,0.016,0.399,0.03
+Decision tree,0.508,0.031,0.549,0.029,0.406,0.585,0.032,0.484,0.03
+Random forest,0.696,0.041,0.697,0.046,0.69,0.298,0.035,0.289,0.039
+Gradient boosting,0.639,0.015,0.63,0.022,0.603,0.397,0.034,0.361,0.015

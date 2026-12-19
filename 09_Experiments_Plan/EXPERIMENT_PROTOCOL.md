@@ -1,4 +1,6 @@
-# Experiment protocol (design only — no experiment has been run)
+# Experiment protocol
+
+Update 19 Dec 2026: the pilot was run on 67 real documents. Results, code and data are in [13_Pilot_Text_Classification](../13_Pilot_Text_Classification). The plan below is the original design.
 
 1. Unit of analysis: one document; pilot sample; justify power before running.
 2. Gold standard: 30–50 documents labelled by people (author + external expert, to be confirmed); kappa on about 20.

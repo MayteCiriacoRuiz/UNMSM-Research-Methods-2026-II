@@ -1,0 +1,19 @@
+n = 67  kappa = 0.807  raw agreement = 0.866
+ai_label        carta  hoja_calculo  informe  nota_memo  otro
+label_doc_type                                               
+carta              15             0        0          1     0
+hoja_calculo        0             6        0          0     0
+informe             1             0        3          6     0
+nota_memo           0             0        0         28     0
+otro                0             0        0          1     6
+Disagreements:
+doc_id label_doc_type  ai_label                                           ai_note
+   D29        informe nota_memo              "informe" interno corto de 2 páginas
+   D30        informe nota_memo              "informe" interno corto de 2 páginas
+   D31        informe nota_memo                     "informe" interno de 1 página
+   D32        informe nota_memo                    "informe" interno de 2 páginas
+   D35        informe nota_memo                     "informe" interno de 1 página
+   D36        informe nota_memo    oficio a la oficina de transparencia del MINSA
+   D48           otro nota_memo         oficio entre entidades con sello de cargo
+   D50          carta nota_memo       oficio de la misma serie; no leído completo
+   D57        informe     carta respuesta a 4 preguntas en .docx; podría ser otro

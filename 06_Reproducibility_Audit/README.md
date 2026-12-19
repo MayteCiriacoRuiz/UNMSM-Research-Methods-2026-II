@@ -1,5 +1,3 @@
-[README_06_Reproducibility_Audit.md](https://github.com/user-attachments/files/33923750/README_06_Reproducibility_Audit.md)
-
 # 06 Reproducibility Audit (Session 6)
 
 Weekly deliverable for *Research Methods & Scientific Integrity in AI* (UNMSM Doctoral Program in Deep Tech, Prof. Dr. Loveleen Gaur). Student: Mayté Ciriaco Ruiz.
