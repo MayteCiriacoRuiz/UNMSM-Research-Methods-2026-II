@@ -1,0 +1,56 @@
+== Majority class (out-of-fold, seed 0) ==
+                   pred_carta  pred_hoja_calculo  pred_informe  pred_nota_memo  pred_otro
+true_carta                  0                  0             0              16          0
+true_hoja_calculo           0                  0             0               6          0
+true_informe                0                  0             0              10          0
+true_nota_memo              0                  0             0              28          0
+true_otro                   0                  0             0               7          0
+
+== Naive Bayes (out-of-fold, seed 0) ==
+                   pred_carta  pred_hoja_calculo  pred_informe  pred_nota_memo  pred_otro
+true_carta                  1                  0             0              15          0
+true_hoja_calculo           0                  0             0               6          0
+true_informe                0                  0             0              10          0
+true_nota_memo              1                  0             0              27          0
+true_otro                   0                  0             0               4          3
+
+== Logistic regression (out-of-fold, seed 0) ==
+                   pred_carta  pred_hoja_calculo  pred_informe  pred_nota_memo  pred_otro
+true_carta                  8                  0             2               6          0
+true_hoja_calculo           1                  2             1               2          0
+true_informe                1                  0             4               5          0
+true_nota_memo              6                  0             1              21          0
+true_otro                   2                  0             0               0          5
+
+== Linear SVM (out-of-fold, seed 0) ==
+                   pred_carta  pred_hoja_calculo  pred_informe  pred_nota_memo  pred_otro
+true_carta                  6                  0             2               8          0
+true_hoja_calculo           0                  3             0               3          0
+true_informe                2                  0             2               6          0
+true_nota_memo              5                  0             0              23          0
+true_otro                   1                  0             0               1          5
+
+== Decision tree (out-of-fold, seed 0) ==
+                   pred_carta  pred_hoja_calculo  pred_informe  pred_nota_memo  pred_otro
+true_carta                  8                  0             4               3          1
+true_hoja_calculo           0                  6             0               0          0
+true_informe                1                  0             5               3          1
+true_nota_memo              6                  0             4              16          2
+true_otro                   1                  0             1               0          5
+
+== Random forest (out-of-fold, seed 0) ==
+                   pred_carta  pred_hoja_calculo  pred_informe  pred_nota_memo  pred_otro
+true_carta                  7                  0             3               6          0
+true_hoja_calculo           0                  6             0               0          0
+true_informe                0                  0             6               2          2
+true_nota_memo              9                  0             1              18          0
+true_otro                   1                  0             1               0          5
+
+== Gradient boosting (out-of-fold, seed 0) ==
+                   pred_carta  pred_hoja_calculo  pred_informe  pred_nota_memo  pred_otro
+true_carta                  7                  0             2               6          1
+true_hoja_calculo           0                  6             0               0          0
+true_informe                1                  0             2               7          0
+true_nota_memo             10                  0             3              15          0
+true_otro                   0                  0             0               2          5
+

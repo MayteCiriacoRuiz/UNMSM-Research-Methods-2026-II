@@ -1,0 +1,8 @@
+model,macro_F1,sd,accuracy,train_val_gap
+Majority class,0.115,0.003,0.346,0.064
+Naive Bayes,0.276,0.016,0.469,0.261
+Logistic regression,0.579,0.035,0.588,0.36
+Linear SVM,0.584,0.03,0.597,0.388
+Decision tree,0.508,0.031,0.406,0.585
+Random forest,0.696,0.041,0.69,0.298
+Gradient boosting,0.639,0.015,0.603,0.397

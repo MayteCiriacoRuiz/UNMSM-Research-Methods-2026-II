@@ -1,0 +1,68 @@
+doc_id,ai_label,ai_confidence,ai_note
+D01,nota_memo,alta,nota informativa interna DGOS
+D02,informe,alta,informe técnico de 20 páginas
+D03,carta,alta,carta EsSalud a la solicitante
+D04,carta,alta,carta OEFA a la solicitante
+D05,carta,alta,oficio dirigido a la solicitante
+D06,nota_memo,alta,memorando interno SERVIR
+D07,hoja_calculo,alta,Excel
+D08,hoja_calculo,alta,Excel
+D09,hoja_calculo,alta,Excel
+D10,nota_memo,alta,memorándum interno OGTI
+D11,nota_memo,alta,nota informativa interna
+D12,carta,alta,carta EsSalud a la solicitante
+D13,nota_memo,alta,nota interna EsSalud
+D14,hoja_calculo,alta,Excel
+D15,otro,media,copia del formulario de solicitud con respuesta
+D16,carta,baja,"OCR ilegible (página girada); asumido por nombre de archivo, REVISAR el PDF"
+D17,nota_memo,media,oficio entre entidades (DIRESA Ica a MINSA)
+D18,otro,media,correos reenviados / cargo de notificación
+D19,carta,alta,carta dirigida a la solicitante
+D20,carta,baja,respuesta por correo impresa a PDF; podría ser otro
+D21,nota_memo,alta,memorándum interno
+D22,nota_memo,alta,nota informativa interna
+D23,carta,media,texto dirigido a la solicitante; podría ser informe
+D24,nota_memo,alta,memorándum interno
+D25,nota_memo,alta,nota informativa interna
+D26,nota_memo,alta,memorándum interno
+D27,nota_memo,alta,nota informativa interna
+D28,carta,alta,carta ANA
+D29,nota_memo,media,"""informe"" interno corto de 2 páginas"
+D30,nota_memo,media,"""informe"" interno corto de 2 páginas"
+D31,nota_memo,media,"""informe"" interno de 1 página"
+D32,nota_memo,media,"""informe"" interno de 2 páginas"
+D33,nota_memo,media,oficio múltiple entre oficinas (18 páginas con anexos)
+D34,nota_memo,media,oficio a la oficina de transparencia del MINSA
+D35,nota_memo,media,"""informe"" interno de 1 página"
+D36,nota_memo,alta,oficio a la oficina de transparencia del MINSA
+D37,informe,baja,tabla de datos escaneada; OCR deficiente
+D38,informe,baja,tabla de datos escaneada; OCR deficiente
+D39,otro,alta,formulario mesa de partes
+D40,otro,alta,formulario mesa de partes
+D41,nota_memo,alta,oficio a la oficina de transparencia del MINSA
+D42,carta,alta,oficio MINEDU dirigido a la solicitante
+D43,nota_memo,media,oficio MINEDU dirigido a otra persona
+D44,nota_memo,media,memorándum interno de CENARES con anexos extensos
+D45,carta,alta,"carta DIRESA Huancavelica a la solicitante (escaneada, OCR)"
+D46,nota_memo,media,oficio interno al responsable del portal de transparencia
+D47,nota_memo,alta,memorándum múltiple a redes de salud
+D48,nota_memo,media,oficio entre entidades con sello de cargo
+D49,nota_memo,alta,oficio entre entidades (encauza solicitud)
+D50,nota_memo,media,oficio de la misma serie; no leído completo
+D51,otro,alta,formulario de solicitud (datos personales retirados)
+D52,carta,alta,carta de Presidencia a la solicitante
+D53,nota_memo,alta,memorando interno
+D54,carta,alta,"carta EsSalud a la solicitante (escaneada, OCR)"
+D55,nota_memo,alta,oficio MINEDU al responsable de acceso del MINSA
+D56,otro,alta,formulario de solicitud (datos retirados)
+D57,carta,baja,respuesta a 4 preguntas en .docx; podría ser otro
+D58,hoja_calculo,alta,Excel
+D59,nota_memo,alta,memorándum interno
+D60,nota_memo,alta,nota informativa interna
+D61,hoja_calculo,alta,Excel
+D62,nota_memo,alta,nota informativa interna
+D63,nota_memo,alta,memorándum interno
+D64,carta,alta,carta Ministerio Público a la solicitante
+D65,nota_memo,alta,oficio interno del Ministerio Público
+D66,carta,alta,carta Ministerio Público a la solicitante
+D67,nota_memo,alta,oficio interno del Ministerio Público
