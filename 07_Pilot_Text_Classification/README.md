@@ -1,4 +1,4 @@
-# 13 Pilot: document-type classification on real documents (19 Dec 2026)
+# 07 Pilot: document-type classification on real documents (19 Dec 2026)
 
 Corpus: 67 real administrative documents received in replies to the author's access-to-information requests (Ley 27806), 2024–2026.
 Task: classify each document as carta, nota_memo, informe, hoja_calculo or otro. Labels: all 67 by the author (gold standard).
