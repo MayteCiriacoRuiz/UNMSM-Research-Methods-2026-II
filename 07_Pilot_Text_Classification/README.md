@@ -4,9 +4,15 @@ Corpus: 67 real administrative documents received in replies to the author's acc
 Task: classify each document as carta, nota_memo, informe, hoja_calculo or otro. Labels: all 67 by the author (gold standard).
 Second annotator: an AI model, declared as such (not a human).
 
+## Executed notebook with all figures
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MayteCiriacoRuiz/UNMSM-Research-Methods-2026-II/blob/main/07_Pilot_Text_Classification/pilot_results_notebook.ipynb)
+
+`pilot_results_notebook.ipynb` holds the saved outputs of a full local run (kappa, 7 models, train vs validation, confusion matrix, masked control, pilot v2). The rerun reproduced the stored CSV files exactly. The document texts are not public, so in Colab the model sections load the stored results instead of retraining; kappa and pilot v2 run from public files. Figures are in `figures/`.
+
 ## Files
 | File | Content |
 | --- | --- |
+| `pilot_results_notebook.ipynb` / `figures/` | Executed notebook and the 5 figures (PNG) |
 | `labels_para_github.csv` | doc_id, entity, file type, pages and the author's label (no text) |
 | `AI_labels_second_annotator_67.csv` | Labels of the declared AI second annotator, with confidence and note |
 | `compute_kappa.py` / `kappa_results.txt` | Cohen's kappa author vs AI: 0.807, raw agreement 0.866, n = 67 |
