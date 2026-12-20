@@ -13,6 +13,8 @@ Second annotator: an AI model, declared as such (not a human).
 | File | Content |
 | --- | --- |
 | `pilot_results_notebook.ipynb` / `figures/` | Executed notebook and the 5 figures (PNG) |
+| `text_models_per_seed.csv` / `text_models_ci95.csv` | Macro-F1 per seed and 95% confidence intervals (t, 4 df); same for `control_masked_*` |
+| `requirements.txt` | Pinned versions used for the executed run |
 | `labels_para_github.csv` | doc_id, entity, file type, pages and the author's label (no text) |
 | `AI_labels_second_annotator_67.csv` | Labels of the declared AI second annotator, with confidence and note |
 | `compute_kappa.py` / `kappa_results.txt` | Cohen's kappa author vs AI: 0.807, raw agreement 0.866, n = 67 |

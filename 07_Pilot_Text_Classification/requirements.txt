@@ -1,0 +1,6 @@
+# Versions used for the executed run of 19-20 Dec 2026 (Python 3.13)
+scikit-learn==1.10.0
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
