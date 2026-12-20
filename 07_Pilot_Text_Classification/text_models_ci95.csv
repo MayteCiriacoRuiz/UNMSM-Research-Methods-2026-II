@@ -1,0 +1,8 @@
+model,mean,sd_ddof1,n_seeds,ci95_low,ci95_high
+Majority class,0.115,0.004,5,0.111,0.12
+Naive Bayes,0.276,0.018,5,0.255,0.298
+Logistic regression,0.579,0.039,5,0.531,0.627
+Linear SVM,0.584,0.034,5,0.542,0.626
+Decision tree,0.508,0.034,5,0.466,0.551
+Random forest,0.696,0.046,5,0.639,0.754
+Gradient boosting,0.639,0.017,5,0.618,0.66
