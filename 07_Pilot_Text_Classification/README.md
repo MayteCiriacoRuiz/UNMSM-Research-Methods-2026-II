@@ -15,6 +15,9 @@ Second annotator: an AI model, declared as such (not a human).
 | `pilot_results_notebook.ipynb` / `figures/` | Executed notebook and the 5 figures (PNG) |
 | `text_models_per_seed.csv` / `text_models_ci95.csv` | Macro-F1 per seed and 95% confidence intervals (t, 4 df); same for `control_masked_*` |
 | `requirements.txt` | Pinned versions used for the executed run |
+| `extract_doc_dates.py` / `doc_dates.csv` | Document dates taken from the texts (53 of 67 dated) |
+| `date_split_results.csv` | Temporal hold-out: train up to 13 Jun 2025, test from 17 Jun 2025 |
+| `llm_zero_shot_reference.csv` | The declared AI second annotator's labels scored as a zero-shot LLM reference (not a scripted run) |
 | `labels_para_github.csv` | doc_id, entity, file type, pages and the author's label (no text) |
 | `AI_labels_second_annotator_67.csv` | Labels of the declared AI second annotator, with confidence and note |
 | `compute_kappa.py` / `kappa_results.txt` | Cohen's kappa author vs AI: 0.807, raw agreement 0.866, n = 67 |

@@ -1,0 +1,7 @@
+Clean-environment run, 20 Dec 2026 (UTC)
+- New Python virtual environment (Python 3.13.18), only the packages in 07_Pilot_Text_Classification/requirements.txt plus nbclient, nbformat and ipykernel to execute the notebook.
+  Installed: scikit-learn==1.10.0, pandas==3.0.5, numpy==2.5.3, scipy==1.18.1, matplotlib==3.11.2
+- Fresh git clone of this repository (branch rigor-executed), then pilot_results_notebook.ipynb executed top to bottom twice:
+  1) Public mode (no document texts, as in Colab): 0 errors. Kappa, CIs, figures and pilot v2 computed; model and date-split sections loaded the stored results. pilot v2 matched pilot_results_v2.csv.
+  2) Full mode (masked texts available locally, not public): 0 errors. text_models_results.csv and control_masked_results.csv matched; every regenerated CSV and figure was byte-identical to the committed files (git status clean).
+- Not done: a run inside Google Colab itself.
