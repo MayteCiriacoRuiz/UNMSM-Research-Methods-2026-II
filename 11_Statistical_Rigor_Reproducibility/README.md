@@ -1,4 +1,4 @@
-# Statistical rigor and reproducibility (executed in the pilot, 19–20 Dec 2026)
+# Statistical rigor and reproducibility
 
 Everything marked **Done** ran in the pilot of folder [`07_Pilot_Text_Classification`](../07_Pilot_Text_Classification) (67 real documents, 5 document types, labels by the author). **Partly done** and **Pending** say exactly what is missing.
 
