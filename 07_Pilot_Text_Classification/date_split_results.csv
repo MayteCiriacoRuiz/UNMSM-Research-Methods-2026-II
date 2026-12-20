@@ -1,0 +1,8 @@
+model,test_macro_F1_mean,test_macro_F1_sd,test_balanced_acc_mean,train_macro_F1_mean,gap_macroF1
+Majority class,0.182,0.0,0.25,0.167,-0.015
+Naive Bayes,0.182,0.0,0.25,0.49,0.309
+Logistic regression,0.389,0.0,0.393,0.892,0.503
+Linear SVM,0.35,0.0,0.357,0.942,0.592
+Decision tree,0.181,0.027,0.194,1.0,0.819
+Random forest,0.592,0.032,0.596,0.942,0.35
+Gradient boosting,0.333,0.015,0.343,1.0,0.667
